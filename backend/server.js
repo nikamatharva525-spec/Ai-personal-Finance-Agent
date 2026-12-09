@@ -14,6 +14,8 @@ import voiceRoutes from "./routes/voiceRoutes.js";
 
 const app = express();
 
+export default app;
+
 // ======================
 // CORS
 // ======================
@@ -154,4 +156,6 @@ const startServer = async () => {
   }
 };
 
-startServer();
+if (!process.env.VERCEL) {
+  startServer();
+}

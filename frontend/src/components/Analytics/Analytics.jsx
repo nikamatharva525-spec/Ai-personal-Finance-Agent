@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 
 import AnalyticsCards from "./AnalyticsCards";
-import ExpensePieChart from "./ExpensePieChart";
-import IncomeExpenseChart from "./IncomeExpenseChart";
+import ExpensePieChart from "./ExpensepieChart";
+import IncomeExpenseChart from "./IncomeExpensechart";
 import SpendingTrend from "./SpendingTrend";
-import TopCategories from "./TopCategories";
+import TopCategories from "./Topcategories";
 import MonthlySummary from "./MonthlySummary";
 
 import { getIncome } from "../../api/incomeApi";

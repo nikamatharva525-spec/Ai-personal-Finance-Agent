@@ -6,7 +6,7 @@ import Register from "./pages/Register";
 import Dashboard from "./pages/Dashboard";
 import Transactions from "./pages/Transactions";
 import Settings from "./pages/Settings";
-import Profile from "./pages/Profile";
+import Profile from "./pages/profile";
 import Help from "./pages/Help";
 import EditProfile from "./pages/EditProfile";
 import Income from "./pages/Income";

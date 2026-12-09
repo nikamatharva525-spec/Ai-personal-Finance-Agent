@@ -7,7 +7,7 @@ import {
   FaEyeSlash,
 } from "react-icons/fa";
 
-import Logo from "./Logo";
+import Logo from "./logo";
 import RememberMe from "./RememberMe";
 import SocialLogin from "./SocialLogin";
 import { loginUser } from "../../api/authApi";
